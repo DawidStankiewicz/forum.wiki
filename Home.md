@@ -25,13 +25,40 @@ The web application in Java. As the title suggests it is a web forum.
 ### Connection
 The connection settings are in the file forum.properties.
 
-`db.driver.name=com.mysql.jdbc.Driver`
-
-`db.jdbc.url=jdbc:mysql://localhost:3306/forum`
-
-`db.username=root`
-
-`db.password=root`
+    db.driver.name=com.mysql.jdbc.Driver
+    db.jdbc.url=jdbc:mysql://localhost:3306/forum
+    db.username=root
+    db.password=root
 
 ### Diagram
 ![Sorry, error loading image of diagram. Diagram is in the file model.mwb at resource/database folder.](http://i.imgur.com/1W1xaBi.png)
+
+
+## Maven dependencies
+
+### Spring Framework 
+Version: 4.3.1.RELEASE
+
+### Spring Security
+Version: 4.1.0.RELEASE
+
+### Spring Data 
+Version: 1.10.2.RELEASE
+
+### Thymeleaf
+Varsion: 3.0.0.RELEASE
+
+### Hibernate
+Version: 5.2.1.FINAL
+
+### JUnit
+Version: 4.12
+
+### MySql Connector
+Version: 5.1.39
+
+### jBCrypt
+Version: 0.3m
+
+### Java Servlet API
+Version: 3.1.0
