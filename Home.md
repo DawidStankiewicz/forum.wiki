@@ -33,4 +33,5 @@ The connection settings are in the file forum.properties.
 
 `db.password=root`
 
-### Schema
+### Diagram
+![Sorry, error loading image of diagram. Diagram is in the file model.mwb at resource/database folder.](http://i.imgur.com/1W1xaBi.png)
