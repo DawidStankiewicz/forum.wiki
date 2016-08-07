@@ -23,7 +23,7 @@ The web application in Java. As the title suggests it is a web forum.
 
 ## Database 
 ### Connection
-The connection settings are in the file forum.properties.
+The connection settings are in the forum.properties file.
 
     db.driver.name=com.mysql.jdbc.Driver
     db.jdbc.url=jdbc:mysql://localhost:3306/forum
@@ -62,3 +62,6 @@ Version: 0.3m
 
 ### Java Servlet API
 Version: 3.1.0
+
+-
+The information on this site may be updated with a delay.
