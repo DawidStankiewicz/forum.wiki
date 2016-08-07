@@ -20,3 +20,17 @@ The web application in Java. As the title suggests it is a web forum.
 ### Only for admin (ROLE_ADMIN): 
 - Creating new section at [/section/new](http://localhost:8080/forum/section/new).
 - Displaying list of all users at [/users](http://localhost:8080/forum//users)
+
+## Database 
+### Connection
+The connection settings are in the file forum.properties.
+
+`db.driver.name=com.mysql.jdbc.Driver`
+
+`db.jdbc.url=jdbc:mysql://localhost:3306/forum`
+
+`db.username=root`
+
+`db.password=root`
+
+### Schema
